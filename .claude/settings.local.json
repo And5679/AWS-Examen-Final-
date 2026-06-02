@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test *)",
+      "Bash(npm run *)",
+      "Bash(aws --version)",
+      "Bash(sam --version)",
+      "Bash(aws sts *)",
+      "Bash(aws secretsmanager *)",
+      "Bash(sam build *)",
+      "Bash(sam deploy *)",
+      "Bash(rm /tmp/jwe-keys.json && echo \"Temp keys deleted\")",
+      "Bash(curl -s -X POST https://zfc2k21img.execute-api.us-east-1.amazonaws.com/prod/encrypt -H 'Content-Type: application/json' -d '{\"payload\": {\"userId\": \"test\"}}')",
+      "Bash(git -C \"/Users/ingalexsi/Documents/PROYECTOS WEB/AWS KIRO\" status)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ],
+    "additionalDirectories": [
+      "/private/tmp"
+    ]
+  }
+}

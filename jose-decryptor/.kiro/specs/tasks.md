@@ -1,0 +1,3 @@
+- Implementar validator, decryptor y verifier.
+- Añadir pruebas unitarias: happy path, token inválido, llave malformada.
+- Documentar pruebas y añadir capturas en README.

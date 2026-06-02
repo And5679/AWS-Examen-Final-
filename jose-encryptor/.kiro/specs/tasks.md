@@ -1,0 +1,3 @@
+- Crear handler simple, validator, signer y encriptador.
+- Escribir pruebas unitarias: happy path y errores de input.
+- Añadir scripts para generación de llaves y despliegue.
